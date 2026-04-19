@@ -1,0 +1,9 @@
+{
+  "name": "seguimiento-psicologia-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MVP para seguimiento automatico de pacientes con tareas y encuesta de bienestar.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

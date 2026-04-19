@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    { "source": "/", "destination": "/public/index.html" },
+    { "source": "/clientes.html", "destination": "/public/clientes.html" },
+    { "source": "/tareas.html", "destination": "/public/tareas.html" },
+    { "source": "/seguimientos.html", "destination": "/public/seguimientos.html" },
+    { "source": "/retencion.html", "destination": "/public/retencion.html" },
+    { "source": "/tiempo-real.html", "destination": "/public/tiempo-real.html" },
+    { "source": "/styles.css", "destination": "/public/styles.css" },
+    { "source": "/app.js", "destination": "/public/app.js" }
+  ]
+}

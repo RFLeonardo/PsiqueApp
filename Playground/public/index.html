@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clinica Flow | Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body data-page="overview">
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <p class="brand-kicker">Clinica Flow</p>
+          <h1>Panel ejecutivo con privacidad por defecto.</h1>
+          <p class="brand-copy">La página principal expone solo métricas globales y alertas tempranas anonimizadas.</p>
+        </div>
+        <nav class="sidebar-nav" aria-label="Modulos">
+          <a class="nav-item is-active" href="/"><span class="nav-title">Inicio</span><span class="nav-copy">Estadisticas generales y alertas</span></a>
+          <a class="nav-item" href="/clientes.html"><span class="nav-title">Clientes</span><span class="nav-copy">Acceso controlado a fichas</span></a>
+          <a class="nav-item" href="/tareas.html"><span class="nav-title">Tareas</span><span class="nav-copy">Planes y adherencia</span></a>
+          <a class="nav-item" href="/seguimientos.html"><span class="nav-title">Seguimientos</span><span class="nav-copy">Mensajes y encuestas</span></a>
+          <a class="nav-item" href="/retencion.html"><span class="nav-title">Retencion</span><span class="nav-copy">Continuidad terapeutica</span></a>
+          <a class="nav-item" href="/tiempo-real.html"><span class="nav-title">Tiempo real</span><span class="nav-copy">Actividad clinica reciente</span></a>
+        </nav>
+      </aside>
+
+      <main class="workspace">
+        <section class="topbar">
+          <div>
+            <p class="eyebrow">Inicio</p>
+            <h2>Vista general sin datos sensibles</h2>
+          </div>
+          <div class="topbar-actions">
+            <span class="panel-tag">Privacidad activa</span>
+          </div>
+        </section>
+
+        <section class="hero-card hero-card-main">
+          <p class="eyebrow">Supervision diaria</p>
+          <h3>Alertas tempranas y desempeño general de la cartera clínica.</h3>
+          <p>Esta vista solo muestra tendencias agregadas y reportes negativos anonimizados para proteger la identidad del cliente.</p>
+        </section>
+
+        <section class="metric-grid" id="overview-metrics"></section>
+
+        <section class="dashboard-grid">
+          <article class="panel panel-wide">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">Alertas tempranas</p>
+                <h3>Reportes negativos recientes</h3>
+              </div>
+            </div>
+            <div class="alert-list" id="overview-alerts"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-head">
+              <div>
+                <p class="eyebrow">Senales</p>
+                <h3>Lectura operativa</h3>
+              </div>
+            </div>
+            <div class="health-list" id="overview-signals"></div>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
